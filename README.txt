@@ -1,29 +1,29 @@
-GEEKHAUSEN PORTFOLIO — STARTER WEBSITE
+GEEKHAUSEN PORTFOLIO — PLACEHOLDER VERSION 2
 
-This is a static HTML/CSS/JavaScript website. It does not need a framework,
-package installation, build command or Node.js.
+Upload these three files directly into the ROOT of your GitHub repository:
+- index.html
+- styles.css
+- script.js
 
-FILES
-- index.html   Main website content
-- styles.css   Visual design and responsive layout
-- script.js    Mobile navigation and automatic footer year
-
-IMPORTANT BEFORE LAUNCH
-1. Replace the illustrative project artwork in index.html with real images
-   of your work. The current artwork is a visual placeholder, not a claim
-   that these are completed client projects.
-2. Update the About copy if you want to adjust the experience wording.
-3. Replace hello@geekhausen.de if you want another contact email.
-4. Replace the # links for Instagram and LinkedIn with your real URLs.
-5. Add your CV as a PDF and create a visible download link if desired.
-
-DEPLOYMENT TO CLOUDFLARE PAGES
+Cloudflare Pages settings:
 - Framework preset: None
 - Build command: leave blank
 - Build output directory: /
 - Root directory: leave blank
 
-Upload the contents of this folder to the root of your GitHub repository
-(so index.html is at the repository root), then Cloudflare Pages can deploy it.
+IMAGE PLAN
+The current site uses CSS-generated typographic placeholders, not real project images.
+It shows five suggested portfolio projects:
+SweepSouth, Gamigo, The Suits, Superbalist and Kale&Me.
 
-The custom domain can be connected after the first successful deployment.
+Target: 5 images per case study = 25 unique images across 5 projects.
+Suggested slots:
+1. Cover / hero (also reused as the homepage card image)
+2. Project overview / key visual
+3. Design detail / close-up
+4. Application / mockup / campaign use
+5. Final outcome / another strong finished example
+
+This is a planning target, not a strict requirement. Some projects may need fewer or more images.
+Only include projects and work you are allowed to show publicly.
+Replace the placeholder panels with real images before the final public launch.
