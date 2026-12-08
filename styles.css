@@ -11,3 +11,18 @@
 @media(max-width:900px){.image-plan{grid-template-columns:1fr 1fr}.image-total{grid-column:2;border-left:0;border-top:1px solid #c9c9bf;padding:18px 0 0;flex-direction:row;align-items:center;flex-wrap:wrap}.image-total strong{font-size:48px}.image-total em{width:100%}}
 @media(max-width:760px){.page-shell{width:calc(100% - 40px)}.site-header{height:72px}.main-nav,.header-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:0;background:none;padding:10px 0 10px 10px}.menu-toggle span{display:block;width:23px;height:1px;background:var(--ink)}.main-nav.is-open{display:flex;position:absolute;top:72px;left:0;right:0;z-index:10;padding:25px 20px;background:var(--paper);border-bottom:1px solid var(--line);margin:0;justify-content:center}.hero{min-height:570px;padding-top:65px}.hero h1{margin:65px 0 35px;font-size:clamp(66px,15vw,110px)}.hero-bottom{grid-template-columns:1fr 60px;gap:20px;padding-bottom:48px}.hero-intro{font-size:15px}.hero-index{display:none}.section-pad{padding:85px 0}.section-heading{display:block;margin-bottom:38px}.section-note{margin-top:20px}.project-grid{grid-template-columns:1fr;gap:38px}.project-wide{grid-column:auto}.project-art,.project-wide .project-art{min-height:290px;aspect-ratio:1.15/1}.image-plan{margin-top:60px;padding:24px;grid-template-columns:1fr;gap:25px}.slot-grid{grid-template-columns:1fr 1fr}.image-total{grid-column:auto}.about-section{margin:0 -20px;padding-left:20px;padding-right:20px}.about-content{grid-template-columns:1fr;gap:30px;padding:20px 0 70px}.about-details{max-width:none}.capabilities{grid-template-columns:1fr;gap:22px}.contact-section h2{font-size:clamp(60px,14vw,100px);margin:55px 0 40px}.contact-bottom{margin-top:75px;align-items:start;flex-direction:column;gap:25px}.site-footer{flex-wrap:wrap;gap:15px;padding:22px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* Scratch-card introduction */
+.scratch-section{padding:42px 0 105px;display:grid;grid-template-columns:1fr minmax(320px,.9fr);column-gap:9%;row-gap:16px;align-items:center}
+.scratch-copy .eyebrow{margin-bottom:17px}
+.scratch-copy h2{font-size:clamp(28px,4.2vw,54px);line-height:1.02;letter-spacing:-.075em;font-weight:600;margin:0}
+.scratch-copy h2 span{color:#999a90}
+.scratch-card{position:relative;min-height:180px;overflow:hidden;border-radius:3px;background:#e8e7e1;color:#171815}
+.scratch-reveal{position:absolute;inset:0;padding:24px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.scratch-reveal-kicker{font:9px var(--mono);letter-spacing:.1em;color:#77786f;margin:0 0 12px}
+.scratch-reveal-message{font-size:clamp(14px,1.35vw,17px);line-height:1.5;letter-spacing:-.025em;max-width:440px;margin:0 0 14px}
+.scratch-reveal a{font-size:11px;font-weight:800;border-bottom:1px solid #999a90;padding-bottom:5px}
+.scratch-reveal a span{margin-left:12px}
+.scratch-canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.scratch-hint{grid-column:2;margin:0;color:#77786f;font:9px var(--mono);letter-spacing:.04em}
+@media(max-width:760px){.scratch-section{grid-template-columns:1fr;gap:22px;padding:20px 0 75px}.scratch-card{min-height:190px}.scratch-hint{grid-column:1}}
