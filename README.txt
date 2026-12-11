@@ -1,29 +1,19 @@
-GEEKHAUSEN PORTFOLIO — PLACEHOLDER VERSION 2
+GEEKHAUSEN WEBSITE UPDATE — APPROVED SCRATCH CARD
 
-Upload these three files directly into the ROOT of your GitHub repository:
+Files:
 - index.html
 - styles.css
 - script.js
+- portrait.jpg
 
-Cloudflare Pages settings:
-- Framework preset: None
-- Build command: leave blank
-- Build output directory: /
-- Root directory: leave blank
+Upload all four files into the ROOT of your existing GitHub repository.
+Cloudflare Pages should deploy automatically after you commit the changes.
 
-IMAGE PLAN
-The current site uses CSS-generated typographic placeholders, not real project images.
-It shows five suggested portfolio projects:
-SweepSouth, Gamigo, The Suits, Superbalist and Kale&Me.
+IMPORTANT — CONTACT FORM EMAIL DELIVERY:
+The contact form design and modal are integrated, but actual email delivery is not yet configured.
+In script.js, find:
+  const FORM_ENDPOINT = "";
+Create a form endpoint (for example with Formspree), configure its recipient as geekhausendesign@gmail.com, and paste the endpoint URL there.
+Until this is configured, the form will display a notice that it is not connected; it will NOT falsely tell visitors that a message was sent.
 
-Target: 5 images per case study = 25 unique images across 5 projects.
-Suggested slots:
-1. Cover / hero (also reused as the homepage card image)
-2. Project overview / key visual
-3. Design detail / close-up
-4. Application / mockup / campaign use
-5. Final outcome / another strong finished example
-
-This is a planning target, not a strict requirement. Some projects may need fewer or more images.
-Only include projects and work you are allowed to show publicly.
-Replace the placeholder panels with real images before the final public launch.
+This package is based on the latest complete website source files available in the ChatGPT Library (saved 8 December 2026). If you have made additional edits directly in GitHub since that snapshot, those changes are not included.
